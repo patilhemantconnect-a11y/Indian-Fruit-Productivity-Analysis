@@ -93,22 +93,14 @@ Key insights and visualizations:
 
 ### 1. Indian Fruit Production Analysis
 
-This dashboard provides insights into fruit production across India, including regional performance, fruit groups and state-wise production.
-
-<p align="center">
-  <img src="Page%201.webp" alt="Indian Fruit Production Dashboard" width="100%">
-</p>
+![Indian Fruit Production Dashboard](./Page%201.png)
 
 ---
 
 ### 2. Indian Fruit Productivity Analysis
 
-This dashboard analyzes fruit productivity, annual yield trends, farm size, fruit groups and state-wise yield efficiency.
+![Indian Fruit Productivity Dashboard](./Page%202.png)
 
-<p align="center">
-  <img src="Page%202.webp" alt="Indian Fruit Productivity Dashboard" width="100%">
-</p>
-## 📁 Project Files
 
 - `Indian_Fruit_Production.pbix` – Power BI dashboard file.
 - `Screenshots/` – Dashboard preview images.
@@ -123,7 +115,7 @@ This dashboard analyzes fruit productivity, annual yield trends, farm size, frui
 
 ## 👨‍💻 Author
 
-**[Your Name]**
+**[Hemant Patil]**
 
 Aspiring Data Analyst | Power BI | SQL | Excel | Data Visualization
 
